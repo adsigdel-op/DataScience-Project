@@ -6,28 +6,25 @@ import pandas as pd
 url = "http://127.0.0.1:8000/patients"
 
 # Get data from FastAPI
-response = requests.get(url)
+response = requests.get(url, timeout=10)
+response.raise_for_status()
 
-if response.status_code == 200:
+# Convert the JSON response into a Pandas DataFrame
+patients = response.json()
+if not patients:
+    raise ValueError("The API returned no patient records to analyze.")
 
-    # Convert JSON into Python data
-    patients = response.json()
+df = pd.DataFrame(patients)
 
-    # Convert data into Pandas DataFrame
-    df = pd.DataFrame(patients)
+print("Patient data retrieved successfully!")
 
-    print("Patient data retrieved successfully!")
+# Display first 10 records
+print("\nFirst 10 Patients:")
+print(df.head(10))
 
-    # Display first 10 records
-    print("\nFirst 10 Patients:")
-    print(df.head(10))
-
-    # Display dataset dimensions
-    print("\nDataset Shape:")
-    print(df.shape)
-
-else:
-    print("Error:", response.status_code)
+# Display dataset dimensions
+print("\nDataset Shape:")
+print(df.shape)
 
 
 # 1. Average patient age

@@ -1,9 +1,15 @@
 
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, status
+from fastapi.responses import RedirectResponse
 from pydantic import BaseModel
 import sqlite3
 
 app = FastAPI()
+
+
+@app.get("/", include_in_schema=False)
+def home():
+    return RedirectResponse(url="/docs")
 
 
 # Patient data structure
@@ -66,7 +72,7 @@ def get_patient_by_id(patient_id: int):
 
 
 # POST: Add a new patient
-@app.post("/patients")
+@app.post("/patients", status_code=status.HTTP_201_CREATED)
 def add_patient(patient: Patient):
 
     conn = sqlite3.connect("patients.db")
