@@ -1,0 +1,201 @@
+patient_id,patient_name,age,gender,blood_group,city,admission_date,department,diagnosis,admission_type,length_of_stay_days,bill_amount_npr,status
+1002,Pranav Maharjan,4,Male,A+,Kathmandu,2025-10-09,Cardiology,High Blood Pressure,Emergency,2,14316.82,Discharged
+1003,Puja Shrestha,30,Female,O-,Butwal,2026-06-02,Pediatrics,Childhood Fever,Scheduled,5,11636.66,Discharged
+1004,Samira Adhikari,21,Other,AB+,Kathmandu,2026-03-09,General Medicine,Hypertension,Referral,3,10780.76,Discharged
+1005,Kritika KC,69,Other,AB-,Butwal,2025-05-08,Emergency,Acute Fever,Emergency,14,32078.38,Discharged
+1006,Nabin Gurung,6,Male,AB-,Banepa,2026-11-09,Cardiology,High Blood Pressure,Scheduled,2,21915.91,Discharged
+1007,Pranav Maharjan,27,Other,B+,Bharatpur,2026-11-18,Neurology,Vertigo,Referral,3,10837.83,Under Treatment
+1008,Aayush Sharma,21,Female,A+,Pokhara,2026-04-19,Pediatrics,Childhood Fever,Scheduled,3,10066.52,Transferred
+1009,Aayush Rai,9,Other,O-,Dhulikhel,2025-08-05,Dermatology,Acne,Referral,10,20929.73,Discharged
+1010,Ramesh Shrestha,19,Male,B-,Banepa,2025-09-29,Emergency,Acute Fever,Referral,2,9440.99,Discharged
+1011,Riya Maharjan,12,Female,O+,Dhulikhel,2025-02-18,Emergency,Minor Injury,Referral,7,20581.89,Discharged
+1012,Puja Gurung,68,Other,AB-,Panauti,2025-09-15,Emergency,Minor Injury,Scheduled,14,30886.15,Under Treatment
+1013,Sujan Bhandari,21,Female,A-,Bhaktapur,2026-04-10,Gynecology,Pelvic Pain,Referral,1,8018.27,Discharged
+1014,Asha Sharma,20,Female,AB-,Bhaktapur,2026-01-18,Pediatrics,Childhood Fever,Emergency,6,17272.95,Discharged
+1015,Pranav Bhandari,31,Female,B+,Biratnagar,2026-08-04,General Medicine,Type 2 Diabetes,Referral,10,21754.79,Discharged
+1016,Bibek Lama,34,Male,O+,Pokhara,2026-06-25,Orthopedics,Fracture,Scheduled,7,29139.74,Discharged
+1017,Puja Rai,16,Other,B-,Kathmandu,2025-09-11,Emergency,Acute Fever,Emergency,2,8512.89,Discharged
+1018,Asha Rai,30,Other,B+,Butwal,2025-03-11,General Medicine,Viral Fever,Referral,10,21594.65,Under Treatment
+1019,Riya Adhikari,32,Male,O+,Biratnagar,2026-04-30,Emergency,Minor Injury,Referral,6,16692.35,Discharged
+1020,Anisha Rai,87,Female,B-,Bharatpur,2026-11-01,General Medicine,Type 2 Diabetes,Scheduled,14,29424.32,Discharged
+1021,Kiran Bhandari,55,Female,A+,Bharatpur,2025-07-07,Orthopedics,Fracture,Emergency,3,12063.07,Discharged
+1022,Aarav Shrestha,31,Male,O-,Bhaktapur,2025-06-20,Cardiology,Arrhythmia,Scheduled,3,21117.15,Discharged
+1023,Puja Sharma,20,Other,AB-,Kathmandu,2025-07-14,Emergency,Acute Fever,Emergency,3,10882.39,Transferred
+1024,Pranav KC,65,Female,O+,Panauti,2026-06-28,Emergency,Minor Injury,Referral,2,9936.04,Transferred
+1025,Ramesh Maharjan,75,Other,AB-,Bhaktapur,2026-09-01,Pediatrics,Childhood Fever,Emergency,1,6421.32,Discharged
+1026,Pranav Sharma,31,Male,A-,Panauti,2025-09-29,Neurology,Tension Headache,Referral,3,9410.47,Discharged
+1027,Nisha Adhikari,65,Male,B+,Biratnagar,2025-09-29,Pediatrics,Respiratory Infection,Referral,2,9363.48,Discharged
+1028,Rohan Gurung,79,Female,A-,Bharatpur,2026-11-01,Dermatology,Acne,Emergency,4,10305.79,Discharged
+1029,Sujan Bhandari,37,Male,AB+,Kathmandu,2026-09-12,Dermatology,Acne,Emergency,2,8329.58,Discharged
+1030,Kiran Bhandari,36,Other,O+,Bharatpur,2025-02-15,Gynecology,Pelvic Pain,Emergency,1,9830.61,Discharged
+1031,Puja Thapa,10,Male,B+,Kathmandu,2025-06-02,Cardiology,Chest Pain,Scheduled,4,20936.95,Under Treatment
+1032,Riya Maharjan,6,Other,B+,Lalitpur,2026-01-02,Neurology,Migraine,Emergency,2,10852.17,Discharged
+1033,Nisha Gurung,53,Female,A-,Dhulikhel,2025-01-26,Orthopedics,Back Pain,Emergency,2,18656.45,Under Treatment
+1034,Nisha Sharma,29,Other,B-,Dhulikhel,2025-07-24,Emergency,Food Poisoning,Scheduled,6,18102.6,Discharged
+1035,Puja Adhikari,9,Female,A-,Bhaktapur,2025-10-13,Dermatology,Acne,Emergency,3,7299.26,Discharged
+1036,Anisha Shrestha,5,Other,B-,Bhaktapur,2025-04-22,Dermatology,Skin Allergy,Emergency,5,10177.79,Discharged
+1037,Bibek Adhikari,1,Male,A-,Pokhara,2026-06-17,Gynecology,Pelvic Pain,Referral,10,26961.7,Discharged
+1038,Kritika Bhandari,85,Female,B-,Dhulikhel,2025-05-08,Neurology,Tension Headache,Referral,5,17002.8,Discharged
+1039,Aarav Gurung,87,Male,B-,Dhulikhel,2025-06-28,Gynecology,Pelvic Pain,Referral,5,14652.2,Discharged
+1040,Mira KC,60,Female,AB+,Bharatpur,2026-03-29,Neurology,Tension Headache,Referral,4,17748.1,Discharged
+1041,Rohan Sharma,12,Female,B-,Biratnagar,2025-08-29,Neurology,Migraine,Referral,5,12508.91,Discharged
+1042,Nisha Thapa,59,Other,A+,Panauti,2026-03-01,Cardiology,Chest Pain,Scheduled,7,25248.16,Discharged
+1043,Kiran Thapa,23,Male,AB-,Biratnagar,2026-06-15,Pediatrics,Respiratory Infection,Referral,4,10822.3,Discharged
+1044,Sujan Bhandari,71,Male,B-,Bhaktapur,2026-04-02,Gynecology,Anemia,Scheduled,7,16821.16,Discharged
+1045,Pranav Thapa,37,Female,B-,Dhulikhel,2025-08-29,Cardiology,Chest Pain,Referral,3,21203.11,Discharged
+1046,Riya Shrestha,28,Other,A+,Butwal,2025-03-07,Orthopedics,Back Pain,Scheduled,3,15637.06,Discharged
+1047,Puja Lama,1,Other,B-,Biratnagar,2025-12-27,Emergency,Food Poisoning,Emergency,3,11915.53,Discharged
+1048,Kiran Thapa,56,Other,A+,Dhulikhel,2026-05-13,Dermatology,Acne,Referral,1,5718.36,Discharged
+1049,Saanvi Gurung,11,Male,AB-,Lalitpur,2026-10-21,General Medicine,Gastritis,Scheduled,3,8176.35,Under Treatment
+1050,Aarav Lama,44,Other,A+,Pokhara,2026-01-24,Neurology,Tension Headache,Emergency,3,14386.72,Transferred
+1051,Aarav Maharjan,84,Female,B-,Banepa,2025-02-11,Cardiology,High Blood Pressure,Scheduled,6,26246.8,Under Treatment
+1052,Anisha Thapa,73,Male,A-,Butwal,2025-08-12,Cardiology,Arrhythmia,Emergency,4,23563.26,Discharged
+1053,Bibek Karki,74,Other,B-,Panauti,2026-11-25,Dermatology,Acne,Referral,10,22540.2,Discharged
+1054,Riya KC,88,Male,A-,Bharatpur,2026-09-07,Dermatology,Acne,Referral,6,14464.55,Under Treatment
+1055,Kiran Lama,2,Female,O+,Banepa,2026-03-07,Neurology,Tension Headache,Referral,7,19565.5,Discharged
+1056,Nisha Karki,79,Male,O-,Lalitpur,2026-07-06,Dermatology,Acne,Scheduled,6,13654.82,Discharged
+1057,Bibek Adhikari,44,Male,AB-,Bhaktapur,2025-01-30,Gynecology,Anemia,Referral,4,13352.69,Discharged
+1058,Nisha Lama,72,Male,O-,Biratnagar,2025-01-11,Dermatology,Eczema,Emergency,4,10510.59,Discharged
+1059,Ramesh Adhikari,38,Male,AB-,Dhulikhel,2025-08-15,Cardiology,Chest Pain,Referral,3,15418.2,Discharged
+1060,Puja Lama,46,Female,B-,Lalitpur,2026-04-10,Neurology,Migraine,Referral,3,14048.41,Discharged
+1061,Anisha Rai,36,Male,B-,Pokhara,2026-08-27,Emergency,Food Poisoning,Emergency,14,29915.02,Discharged
+1062,Rohan KC,2,Male,A-,Kathmandu,2026-07-01,Dermatology,Eczema,Referral,2,5822.38,Discharged
+1063,Sujan Tamang,61,Female,A-,Dhulikhel,2026-05-06,Dermatology,Eczema,Scheduled,4,10254.86,Discharged
+1064,Nisha Karki,74,Other,O+,Butwal,2026-10-07,Cardiology,Chest Pain,Referral,5,24402.08,Discharged
+1065,Riya Gurung,67,Other,A+,Butwal,2026-01-25,Pediatrics,Childhood Fever,Referral,4,12034.25,Discharged
+1066,Mira Sharma,27,Male,O-,Butwal,2026-10-03,Cardiology,High Blood Pressure,Scheduled,2,17882.25,Discharged
+1067,Pranav KC,5,Female,AB+,Butwal,2025-08-26,Dermatology,Skin Allergy,Referral,3,10006.58,Discharged
+1068,Mira Gurung,55,Other,AB+,Biratnagar,2025-04-28,Pediatrics,Dehydration,Emergency,4,12422.83,Discharged
+1069,Puja Tamang,89,Male,A-,Butwal,2025-11-08,Emergency,Acute Fever,Emergency,5,14488.24,Under Treatment
+1070,Aarav KC,42,Male,A+,Banepa,2026-09-11,Gynecology,Pelvic Pain,Scheduled,2,11777.52,Discharged
+1071,Pranav Tamang,36,Male,O+,Pokhara,2025-07-05,Emergency,Food Poisoning,Scheduled,14,29516.58,Discharged
+1072,Puja Sharma,21,Male,A-,Pokhara,2025-12-04,Cardiology,Chest Pain,Scheduled,3,25438.38,Discharged
+1073,Puja Tamang,15,Male,A+,Lalitpur,2026-02-18,Neurology,Migraine,Referral,7,20207.79,Under Treatment
+1074,Kritika Tamang,80,Other,O-,Panauti,2026-05-26,Neurology,Migraine,Emergency,5,17872.46,Discharged
+1075,Nisha Karki,21,Male,A-,Banepa,2025-11-15,Pediatrics,Respiratory Infection,Scheduled,4,12858.65,Discharged
+1076,Nabin Rai,66,Other,B+,Panauti,2025-10-07,Dermatology,Skin Allergy,Scheduled,3,8943.62,Discharged
+1077,Kritika Maharjan,44,Other,O-,Banepa,2026-06-04,Gynecology,Pelvic Pain,Scheduled,3,14613.71,Discharged
+1078,Nisha Maharjan,45,Male,B-,Dhulikhel,2025-12-07,Emergency,Food Poisoning,Emergency,4,15962.25,Discharged
+1079,Rohan Tamang,61,Female,B+,Bharatpur,2026-01-26,Neurology,Vertigo,Referral,3,12540.23,Discharged
+1080,Rohan Karki,13,Male,AB+,Pokhara,2026-03-27,Neurology,Migraine,Referral,1,10401.82,Under Treatment
+1081,Nabin Adhikari,84,Other,O-,Bharatpur,2025-03-24,Gynecology,Pelvic Pain,Emergency,7,17829.23,Under Treatment
+1082,Anisha KC,31,Other,A-,Biratnagar,2026-10-09,Cardiology,High Blood Pressure,Emergency,5,22924.14,Discharged
+1083,Samira Shrestha,4,Female,B-,Bharatpur,2025-02-17,Dermatology,Skin Allergy,Scheduled,3,7966.68,Discharged
+1084,Ramesh Thapa,22,Female,O-,Bhaktapur,2025-06-29,Orthopedics,Joint Pain,Scheduled,1,12364.13,Under Treatment
+1085,Puja Thapa,86,Female,O-,Pokhara,2025-01-10,Dermatology,Skin Allergy,Referral,7,15162.52,Discharged
+1086,Asha Karki,82,Female,O+,Butwal,2026-03-11,Dermatology,Skin Allergy,Scheduled,5,12770.51,Discharged
+1087,Sujan Sharma,90,Other,A+,Butwal,2025-10-30,Dermatology,Skin Allergy,Referral,1,6118.81,Under Treatment
+1088,Rohan KC,37,Female,A+,Bhaktapur,2025-08-24,Emergency,Acute Fever,Scheduled,5,15418.58,Discharged
+1089,Aayush Lama,75,Male,B+,Lalitpur,2026-01-09,General Medicine,Hypertension,Emergency,6,16094.83,Discharged
+1090,Kritika Lama,68,Male,A-,Biratnagar,2026-05-29,Neurology,Tension Headache,Emergency,10,31636.13,Under Treatment
+1091,Samira Karki,29,Male,A+,Bhaktapur,2026-11-24,Orthopedics,Joint Pain,Referral,6,19094.23,Transferred
+1092,Samira Karki,59,Other,B-,Biratnagar,2026-01-13,Cardiology,Chest Pain,Emergency,5,19338.17,Discharged
+1093,Kritika KC,79,Male,A-,Banepa,2025-08-15,Neurology,Tension Headache,Emergency,5,20182.21,Discharged
+1094,Puja Shrestha,39,Other,B+,Dhulikhel,2026-05-20,General Medicine,Gastritis,Referral,2,7271.19,Discharged
+1095,Samira Rai,63,Male,O-,Lalitpur,2026-09-23,Cardiology,High Blood Pressure,Scheduled,3,21570.36,Transferred
+1096,Anisha Tamang,88,Female,B-,Butwal,2026-01-12,Cardiology,Arrhythmia,Emergency,4,23811.15,Transferred
+1097,Pranav Bhandari,43,Female,B-,Lalitpur,2025-09-07,General Medicine,Gastritis,Scheduled,14,30035.66,Under Treatment
+1098,Anisha KC,77,Female,B+,Kathmandu,2025-01-03,Orthopedics,Fracture,Scheduled,3,12200.55,Transferred
+1099,Riya Bhandari,76,Female,A-,Biratnagar,2025-11-28,Pediatrics,Respiratory Infection,Scheduled,1,6240.63,Discharged
+1100,Suman Gurung,66,Male,A+,Kathmandu,2026-08-31,Neurology,Vertigo,Scheduled,2,16389.34,Discharged
+1101,Pranav Adhikari,55,Other,B+,Panauti,2025-04-21,Gynecology,Routine Checkup,Emergency,4,15023.52,Under Treatment
+1102,Kiran Bhandari,80,Other,O+,Panauti,2026-10-11,Dermatology,Skin Allergy,Referral,4,11775.46,Discharged
+1103,Riya Tamang,84,Female,O+,Pokhara,2026-10-29,Cardiology,High Blood Pressure,Scheduled,7,26454.74,Discharged
+1104,Asha Karki,54,Female,A-,Panauti,2025-04-08,Gynecology,Anemia,Scheduled,3,11690.93,Discharged
+1105,Puja Adhikari,48,Other,A-,Dhulikhel,2025-05-14,Cardiology,Chest Pain,Scheduled,4,22630.65,Discharged
+1106,Asha Rai,7,Female,AB-,Bharatpur,2025-10-22,Gynecology,Pelvic Pain,Scheduled,5,14986.4,Discharged
+1107,Sabina Maharjan,36,Other,A+,Butwal,2026-08-11,Cardiology,Chest Pain,Referral,2,17505.52,Discharged
+1108,Rohan Maharjan,4,Other,O+,Panauti,2025-07-04,Dermatology,Skin Allergy,Emergency,3,8571.71,Discharged
+1109,Mira Adhikari,12,Male,AB-,Butwal,2026-06-28,General Medicine,Hypertension,Referral,2,8673.16,Discharged
+1110,Riya Tamang,7,Other,O-,Dhulikhel,2025-06-09,Cardiology,Chest Pain,Scheduled,2,20900.37,Discharged
+1111,Ramesh Tamang,66,Other,AB+,Kathmandu,2025-04-27,Pediatrics,Childhood Fever,Emergency,3,11063.33,Discharged
+1112,Kritika Adhikari,77,Female,A+,Biratnagar,2025-02-26,Gynecology,Routine Checkup,Referral,1,9123.62,Discharged
+1113,Puja KC,23,Male,A-,Dhulikhel,2025-05-13,Gynecology,Pelvic Pain,Referral,3,9443.06,Discharged
+1114,Riya Gurung,56,Female,O+,Kathmandu,2025-01-20,General Medicine,Hypertension,Scheduled,4,10394.78,Discharged
+1115,Riya Karki,80,Female,O+,Butwal,2026-04-17,Orthopedics,Fracture,Scheduled,7,22805.59,Under Treatment
+1116,Suman Bhandari,51,Female,AB-,Pokhara,2025-11-14,Cardiology,High Blood Pressure,Referral,6,29197.21,Discharged
+1117,Rohan KC,31,Female,B+,Biratnagar,2025-04-16,Orthopedics,Joint Pain,Scheduled,2,17561.75,Discharged
+1118,Rohan Tamang,88,Female,O-,Biratnagar,2026-08-02,Emergency,Food Poisoning,Referral,5,16386.04,Transferred
+1119,Kiran Tamang,36,Female,A+,Pokhara,2026-08-29,Dermatology,Skin Allergy,Scheduled,1,4374.11,Discharged
+1120,Saanvi Tamang,83,Other,B-,Pokhara,2025-04-03,Cardiology,Arrhythmia,Referral,5,15391.27,Discharged
+1121,Pranav Bhandari,65,Other,B+,Kathmandu,2025-06-04,Emergency,Food Poisoning,Emergency,10,22198.51,Discharged
+1122,Aayush KC,57,Other,A+,Pokhara,2026-06-21,Emergency,Food Poisoning,Emergency,4,14491.96,Discharged
+1123,Sabina Thapa,13,Male,A-,Butwal,2026-07-26,Neurology,Vertigo,Referral,5,16901.66,Discharged
+1124,Pranav Gurung,45,Other,O+,Pokhara,2025-11-14,Orthopedics,Back Pain,Emergency,14,40448.62,Discharged
+1125,Kritika Thapa,83,Female,AB-,Biratnagar,2026-11-18,Cardiology,Arrhythmia,Emergency,3,23383.1,Discharged
+1126,Suman Sharma,18,Other,AB-,Butwal,2025-06-08,Pediatrics,Respiratory Infection,Emergency,1,5244.55,Under Treatment
+1127,Mira Lama,20,Male,A+,Dhulikhel,2025-06-16,Gynecology,Pelvic Pain,Scheduled,2,10494.7,Discharged
+1128,Asha Rai,57,Male,O-,Biratnagar,2026-09-18,Pediatrics,Dehydration,Scheduled,3,10492.74,Discharged
+1129,Sabina Thapa,65,Male,A+,Biratnagar,2026-06-25,Gynecology,Routine Checkup,Scheduled,3,13687.39,Discharged
+1130,Riya Karki,67,Female,O-,Pokhara,2025-05-08,Cardiology,Arrhythmia,Emergency,3,15410.55,Discharged
+1131,Samira Rai,7,Female,AB-,Panauti,2026-02-10,Gynecology,Routine Checkup,Referral,4,14857.57,Discharged
+1132,Asha Tamang,19,Other,A+,Panauti,2025-05-21,Neurology,Tension Headache,Emergency,1,10391.16,Under Treatment
+1133,Riya Karki,28,Male,B-,Bhaktapur,2025-06-03,Dermatology,Acne,Emergency,4,10248.87,Discharged
+1134,Sabina Bhandari,31,Female,B-,Banepa,2026-03-06,General Medicine,Viral Fever,Scheduled,5,15372.99,Discharged
+1135,Pranav Bhandari,1,Male,A-,Bharatpur,2026-09-22,Gynecology,Routine Checkup,Referral,3,14836.86,Discharged
+1136,Pranav Adhikari,50,Female,A-,Butwal,2026-04-27,General Medicine,Hypertension,Referral,1,6295.33,Discharged
+1137,Mira KC,18,Male,O-,Banepa,2025-02-15,Neurology,Vertigo,Emergency,3,14807.08,Discharged
+1138,Kritika Bhandari,59,Male,O-,Bhaktapur,2025-02-07,Cardiology,High Blood Pressure,Emergency,3,21696.35,Discharged
+1139,Aayush Gurung,37,Female,AB-,Dhulikhel,2026-01-01,Pediatrics,Childhood Fever,Scheduled,7,16884.17,Discharged
+1140,Sujan Karki,50,Other,O+,Panauti,2025-12-14,Emergency,Food Poisoning,Scheduled,14,29398.29,Discharged
+1141,Kritika Gurung,70,Male,O+,Banepa,2025-10-28,Orthopedics,Joint Pain,Referral,3,21367.76,Discharged
+1142,Saanvi Karki,45,Other,O+,Pokhara,2026-04-03,Emergency,Food Poisoning,Referral,1,6596.79,Under Treatment
+1143,Saanvi Thapa,4,Female,B-,Pokhara,2025-05-27,Orthopedics,Back Pain,Scheduled,7,22482.45,Discharged
+1144,Ramesh Thapa,73,Other,AB-,Dhulikhel,2025-02-03,Gynecology,Anemia,Scheduled,5,13939.74,Discharged
+1145,Nabin Bhandari,32,Female,AB+,Bhaktapur,2025-04-27,Dermatology,Acne,Referral,1,6369.54,Discharged
+1146,Pranav Tamang,28,Female,O-,Panauti,2026-09-19,Emergency,Food Poisoning,Referral,3,11649.5,Under Treatment
+1147,Kritika Thapa,86,Other,B+,Pokhara,2025-12-22,Neurology,Tension Headache,Referral,5,19156.22,Discharged
+1148,Samira Tamang,16,Other,B+,Butwal,2025-07-25,Pediatrics,Dehydration,Emergency,6,17366.9,Discharged
+1149,Riya Shrestha,40,Other,A-,Banepa,2026-02-12,Cardiology,Chest Pain,Scheduled,14,39931.22,Discharged
+1150,Rohan Shrestha,58,Other,A+,Panauti,2026-04-23,Cardiology,Chest Pain,Referral,5,21583.8,Discharged
+1151,Samira Bhandari,39,Male,A-,Bhaktapur,2025-06-18,Orthopedics,Fracture,Emergency,2,14136.53,Under Treatment
+1152,Ramesh Thapa,17,Female,AB-,Butwal,2026-10-03,Dermatology,Acne,Emergency,3,8158.98,Discharged
+1153,Bibek Maharjan,11,Male,A+,Biratnagar,2025-02-16,General Medicine,Hypertension,Referral,10,21333.67,Discharged
+1154,Saanvi Thapa,83,Male,O+,Biratnagar,2025-11-06,Dermatology,Acne,Scheduled,4,9900.7,Under Treatment
+1155,Samira Shrestha,44,Female,AB-,Bharatpur,2026-09-14,Pediatrics,Dehydration,Referral,2,9364.6,Under Treatment
+1156,Nabin Maharjan,41,Male,B-,Banepa,2025-09-05,Cardiology,High Blood Pressure,Scheduled,4,21914.19,Discharged
+1157,Kritika Tamang,25,Female,A-,Dhulikhel,2025-06-13,Neurology,Tension Headache,Referral,4,16761.25,Discharged
+1158,Asha Gurung,31,Other,A+,Panauti,2025-08-09,Emergency,Food Poisoning,Scheduled,4,10098.41,Discharged
+1159,Saanvi Maharjan,34,Other,B-,Pokhara,2026-01-10,Orthopedics,Back Pain,Referral,6,22999.07,Discharged
+1160,Sabina Karki,10,Female,A-,Dhulikhel,2026-01-31,Dermatology,Skin Allergy,Scheduled,4,11257.17,Discharged
+1161,Nabin Bhandari,72,Female,A+,Kathmandu,2026-01-10,Neurology,Vertigo,Emergency,6,17001.64,Discharged
+1162,Aayush Thapa,61,Male,AB+,Butwal,2026-06-16,Neurology,Vertigo,Scheduled,4,19525.33,Discharged
+1163,Anisha Shrestha,73,Other,AB+,Kathmandu,2025-11-03,Emergency,Food Poisoning,Referral,4,15872.26,Discharged
+1164,Asha Thapa,34,Other,O+,Banepa,2026-11-03,Emergency,Acute Fever,Referral,6,16868.5,Discharged
+1165,Kiran Adhikari,5,Male,B+,Dhulikhel,2026-08-10,Pediatrics,Respiratory Infection,Referral,10,23401.86,Discharged
+1166,Suman Rai,53,Other,AB-,Biratnagar,2026-05-29,Pediatrics,Childhood Fever,Referral,6,15523.31,Under Treatment
+1167,Samira KC,41,Other,AB+,Butwal,2025-06-27,Gynecology,Pelvic Pain,Scheduled,4,11490.14,Discharged
+1168,Asha Adhikari,32,Male,AB-,Bharatpur,2025-10-13,Pediatrics,Dehydration,Referral,4,12459.05,Discharged
+1169,Samira Thapa,37,Male,A+,Bhaktapur,2025-05-05,Dermatology,Skin Allergy,Referral,4,9345.04,Discharged
+1170,Puja Lama,45,Male,B+,Panauti,2026-03-29,Cardiology,High Blood Pressure,Referral,5,24291.27,Discharged
+1171,Nisha Sharma,32,Female,O+,Pokhara,2025-02-21,Pediatrics,Childhood Fever,Referral,5,15484.7,Discharged
+1172,Asha Tamang,13,Other,B-,Bhaktapur,2026-11-29,Emergency,Acute Fever,Scheduled,6,17671.07,Discharged
+1173,Nisha Bhandari,83,Other,A+,Banepa,2025-03-02,Dermatology,Acne,Scheduled,10,21429.02,Discharged
+1174,Saanvi Sharma,5,Male,A-,Pokhara,2026-02-11,Orthopedics,Joint Pain,Scheduled,6,29453.72,Discharged
+1175,Suman Tamang,83,Male,B-,Panauti,2026-07-11,Emergency,Minor Injury,Scheduled,4,12393.14,Under Treatment
+1176,Bibek Thapa,59,Other,O+,Dhulikhel,2026-10-26,Orthopedics,Joint Pain,Referral,2,14294.52,Discharged
+1177,Asha Adhikari,12,Female,A+,Bhaktapur,2026-02-15,Neurology,Migraine,Scheduled,5,19606.54,Discharged
+1178,Samira Lama,58,Female,A+,Panauti,2025-10-01,Pediatrics,Childhood Fever,Scheduled,10,22126.87,Discharged
+1179,Kritika Lama,21,Female,AB+,Pokhara,2026-02-20,Dermatology,Acne,Referral,5,12198.78,Under Treatment
+1180,Asha Bhandari,29,Other,B-,Lalitpur,2025-05-17,Pediatrics,Childhood Fever,Referral,4,10836.67,Discharged
+1181,Anisha Sharma,68,Other,B-,Butwal,2026-04-03,Cardiology,Chest Pain,Referral,4,25083.86,Discharged
+1182,Pranav Bhandari,22,Male,A+,Biratnagar,2025-12-02,Orthopedics,Joint Pain,Emergency,7,25697.61,Discharged
+1183,Aarav Shrestha,59,Male,A+,Lalitpur,2026-08-01,Gynecology,Anemia,Referral,1,11024.76,Discharged
+1184,Asha Sharma,6,Male,O+,Banepa,2026-03-10,Cardiology,High Blood Pressure,Emergency,3,20613.44,Discharged
+1185,Nabin Karki,48,Other,B+,Pokhara,2026-01-27,Gynecology,Anemia,Emergency,4,13935.56,Under Treatment
+1186,Kritika Tamang,69,Other,O+,Bharatpur,2026-02-07,Orthopedics,Fracture,Scheduled,4,21760.82,Discharged
+1187,Anisha Sharma,32,Other,O+,Butwal,2026-04-17,Pediatrics,Childhood Fever,Emergency,3,8591.17,Discharged
+1188,Nisha Lama,27,Female,O+,Biratnagar,2025-03-10,Pediatrics,Childhood Fever,Emergency,2,7406.81,Discharged
+1189,Ramesh Adhikari,8,Other,AB-,Lalitpur,2025-05-24,Pediatrics,Childhood Fever,Scheduled,4,9962.67,Discharged
+1190,Mira KC,85,Other,O+,Bharatpur,2026-06-18,Orthopedics,Fracture,Scheduled,2,11837.05,Discharged
+1191,Riya Shrestha,45,Female,AB+,Dhulikhel,2026-10-21,General Medicine,Hypertension,Emergency,5,12974.69,Under Treatment
+1192,Riya Bhandari,31,Other,B+,Dhulikhel,2025-08-19,Emergency,Food Poisoning,Emergency,3,13058.29,Discharged
+1193,Pranav Bhandari,27,Other,B-,Kathmandu,2025-12-05,Dermatology,Skin Allergy,Scheduled,5,11925.79,Under Treatment
+1194,Puja Rai,87,Male,B-,Pokhara,2026-09-12,Gynecology,Routine Checkup,Scheduled,5,16784.17,Under Treatment
+1195,Nisha Lama,28,Other,B-,Dhulikhel,2025-07-14,General Medicine,Type 2 Diabetes,Emergency,14,28290.09,Discharged
+1196,Asha Tamang,37,Female,O-,Pokhara,2026-01-25,Neurology,Tension Headache,Emergency,4,16004.15,Discharged
+1197,Rohan Sharma,41,Male,O+,Bhaktapur,2026-02-28,Neurology,Vertigo,Emergency,1,13491.22,Under Treatment
+1198,Aayush Gurung,43,Male,O-,Biratnagar,2025-08-24,Pediatrics,Dehydration,Emergency,3,7554.12,Under Treatment
+1199,Saanvi Bhandari,22,Female,A-,Kathmandu,2025-05-24,Neurology,Vertigo,Emergency,6,18112.68,Discharged
+1200,Saanvi Maharjan,18,Other,O-,Biratnagar,2026-10-08,Gynecology,Routine Checkup,Emergency,2,10977.09,Discharged
+1201,Puja Gurung,69,Female,O+,Banepa,2026-07-19,General Medicine,Hypertension,Emergency,3,11117.51,Discharged
